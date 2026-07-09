@@ -1,0 +1,30 @@
+{
+    "project_name": "Movie Recommendation System",
+    "version": "1.0.0",
+    "creation_timestamp": "2026-07-09 20:13:50",
+    "dataset_name": "movies.csv",
+    "number_of_movies": 4800,
+    "number_of_features": 6,
+    "feature_columns": [
+        "genres",
+        "keywords",
+        "cast",
+        "director",
+        "tagline",
+        "overview"
+    ],
+    "vectorizer_type": "TF-IDF",
+    "max_features": 5000,
+    "ngram_range": [
+        1,
+        2
+    ],
+    "recommendation_type": "Content Based",
+    "similarity_algorithm": "Linear Kernel",
+    "python_version": "3.12.13",
+    "sklearn_version": "1.6.1",
+    "pandas_version": "2.2.2",
+    "numpy_version": "2.0.2",
+    "author": "ML Engineer Core Subagent",
+    "deployment_target": "Streamlit Community Cloud"
+}

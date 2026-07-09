@@ -1,0 +1,12 @@
+{
+    "artifact_paths": {
+        "dataframe": "models/movies_processed.pkl",
+        "similarity": "models/cosine_similarity.pkl",
+        "vectorizer": "models/tfidf_vectorizer.pkl",
+        "lookup": "models/title_to_index.pkl"
+    },
+    "expected_input_column": "title",
+    "expected_output_format": "DataFrame",
+    "default_top_n": 10,
+    "supported_search_type": "Case-Insensitive"
+}
